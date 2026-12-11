@@ -2,7 +2,7 @@
 
 | Member | Registration No. | Technical contribution | Demonstrated component | Video Timestamp | Commit / Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Member 1 | `[REG_NO_1]` | Module 1: API Gateway & Chat UI | `src/api/app.py`, `src/ui/streamlit_app.py` |  | `[commit-hash]` |
+| Amrutha Sureshkumar| `2025aa05034@wil.bits-pilani.ac.in` | Module 1: API Gateway & Chat UI | `src/api/app.py`, `src/ui/streamlit_app.py` |  | `[commit-hash]` |
 | Member 2 — Aneesh Murali (`2025aa05834@wilp.bits-pilani.ac.in`) | `2025aa05834` | Module 2: SQLite Schema & Multi-Turn Memory | `src/db/database.py`, `src/dialogue/memory.py` |  | `[commit-hash]` |
 | Member 3 — Urvik Gala (Coordinator) | `[REG_NO_3]` | Module 3: Gemini LLM Engine & Tool Router | `src/llm/gemini_engine.py` |  | Setup: `e93a36dc21a4a5258dae20e0072694ed3ab60876`; LLM: `86c75fb212d42f5aacdfff8026bf339fb1316d62` |
 | Member 4 | `[REG_NO_4]` | Module 4: Domain Tools, ActionStatus & Tests | `src/tools/museum_tools.py`, `tests/test_scenarios.py`, `tests/test_negative.py` |  | `[commit-hash]` |
